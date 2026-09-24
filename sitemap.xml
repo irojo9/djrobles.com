@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://djrobles.com/</loc>
+    <lastmod>2026-09-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>1.0</priority>
+    <image:image><image:loc>https://djrobles.com/assets/img/og-image.jpg</image:loc></image:image>
+    <image:image><image:loc>https://djrobles.com/assets/img/dj-outdoor-yellow4.jpg</image:loc></image:image>
+    <image:image><image:loc>https://djrobles.com/assets/img/club1_cropped.jpg</image:loc></image:image>
+    <image:image><image:loc>https://djrobles.com/assets/img/dj-purple-mixing.jpg</image:loc></image:image>
+    <image:image><image:loc>https://djrobles.com/assets/img/dj-red-portrait.jpg</image:loc></image:image>
+  </url>
+</urlset>

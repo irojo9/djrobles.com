@@ -1,170 +1,348 @@
 <!doctype html>
-<html lang="es">
+<html lang="es" class="no-js">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta name="description" content="DJ ROBLES — música profesional para bodas, fiestas, clubs y eventos en España." />
-    <meta name="theme-color" content="#090909" />
-    <title>DJ ROBLES | Música Profesional para Eventos</title>
-    <link rel="stylesheet" href="assets/fonts/google-fonts.css" />
-    <link rel="stylesheet" href="styles.css" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>DJ Robles | DJ para Bodas, Fiestas y Eventos en España</title>
+    <meta name="description" content="DJ Robles, DJ profesional para bodas, fiestas patronales, cumpleaños, clubs y eventos corporativos en toda España. Equipo Pioneer DJ, sonido e iluminación LED. Presupuesto en 24 h." />
+    <meta name="robots" content="index, follow, max-image-preview:large" />
+    <link rel="canonical" href="https://djrobles.com/" />
+    <meta name="theme-color" content="#070707" />
+    <meta name="color-scheme" content="dark" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_ES" />
+    <meta property="og:site_name" content="DJ Robles" />
+    <meta property="og:url" content="https://djrobles.com/" />
+    <meta property="og:title" content="DJ Robles | DJ para Bodas, Fiestas y Eventos en España" />
+    <meta property="og:description" content="Música que transforma momentos en recuerdos inolvidables. Bodas, fiestas patronales, clubs y eventos corporativos. Reserva tu fecha." />
+    <meta property="og:image" content="https://djrobles.com/assets/img/og-image.jpg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="DJ Robles pinchando ante una calle llena de público" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="DJ Robles | DJ para Bodas, Fiestas y Eventos en España" />
+    <meta name="twitter:description" content="DJ profesional para bodas, fiestas patronales, clubs y eventos corporativos en toda España." />
+    <meta name="twitter:image" content="https://djrobles.com/assets/img/og-image.jpg" />
+
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png" />
+    <link rel="apple-touch-icon" href="assets/apple-touch-icon.png" />
+    <link rel="manifest" href="site.webmanifest" />
+
+    <link rel="preload" href="assets/fonts/bebas-neue-400.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="assets/fonts/barlow-condensed-600.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" as="image" type="image/webp" imagesrcset="assets/img/dj-crowd-street-480.webp 480w, assets/img/dj-crowd-street-960.webp 960w, assets/img/dj-crowd-street-1066.webp 1066w" imagesizes="100vw" fetchpriority="high" />
+    <link rel="stylesheet" href="styles.css?v=2" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "WebSite",
+            "@id": "https://djrobles.com/#website",
+            "url": "https://djrobles.com/",
+            "name": "DJ Robles",
+            "inLanguage": "es-ES",
+            "publisher": { "@id": "https://djrobles.com/#business" }
+          },
+          {
+            "@type": "EntertainmentBusiness",
+            "@id": "https://djrobles.com/#business",
+            "name": "DJ Robles",
+            "alternateName": "Robles DJ",
+            "description": "DJ profesional para bodas, fiestas patronales, cumpleaños, clubs y eventos corporativos en toda España.",
+            "url": "https://djrobles.com/",
+            "logo": "https://djrobles.com/assets/apple-touch-icon.png",
+            "image": [
+              "https://djrobles.com/assets/img/og-image.jpg",
+              "https://djrobles.com/assets/img/dj-outdoor-yellow4.jpg",
+              "https://djrobles.com/assets/img/club1_cropped.jpg"
+            ],
+            "telephone": "+34637404337",
+            "email": "BookingRoblesDJ@gmail.com",
+            "areaServed": { "@type": "Country", "name": "España" },
+            "knowsLanguage": "es",
+            "sameAs": [
+              "https://www.instagram.com/RoblesDJ_/",
+              "https://www.youtube.com/@roblesdj"
+            ],
+            "hasOfferCatalog": {
+              "@type": "OfferCatalog",
+              "name": "Servicios de DJ",
+              "itemListElement": [
+                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "DJ para bodas" } },
+                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "DJ para fiestas patronales" } },
+                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "DJ para fiestas y cumpleaños" } },
+                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "DJ para eventos corporativos" } },
+                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Alquiler de equipo de sonido" } },
+                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Iluminación LED para eventos" } }
+              ]
+            }
+          },
+          {
+            "@type": "FAQPage",
+            "@id": "https://djrobles.com/#faq",
+            "mainEntity": [{"@type": "Question", "name": "¿Para qué tipo de eventos puedo contratar a DJ Robles?", "acceptedAnswer": {"@type": "Answer", "text": "Bodas, cumpleaños, fiestas patronales, eventos corporativos, clubs y discotecas, y fiestas privadas. Cada sesión se prepara a medida según el tipo de evento y el público."}},{"@type": "Question", "name": "¿En qué zonas trabajas?", "acceptedAnswer": {"@type": "Answer", "text": "Trabajo en toda España. Escríbeme con la fecha y la localidad de tu evento y te confirmo la disponibilidad."}},{"@type": "Question", "name": "¿El servicio incluye equipo de sonido e iluminación?", "acceptedAnswer": {"@type": "Answer", "text": "Trabajo con equipos Pioneer DJ y puedo encargarme del sistema de sonido y de la iluminación LED sincronizada con la música. El presupuesto se adapta a lo que necesite tu evento y al espacio."}},{"@type": "Question", "name": "¿Qué estilos de música pinchas?", "acceptedAnswer": {"@type": "Answer", "text": "House y Tech House, pop y comercial, reggaeton y urban, y clásicos de los 80, 90 y 2000. Antes del evento hablamos para adaptar la música a tus gustos y a los de tus invitados."}},{"@type": "Question", "name": "¿Cómo pido presupuesto?", "acceptedAnswer": {"@type": "Answer", "text": "Rellena el formulario de contacto, llámame al +34 637 404 337 o escríbeme por WhatsApp. Te envío un presupuesto personalizado en menos de 24 horas."}},{"@type": "Question", "name": "¿Con cuánta antelación debo reservar?", "acceptedAnswer": {"@type": "Answer", "text": "Te recomiendo reservar con la mayor antelación posible, sobre todo para bodas y fiestas de verano, ya que las fechas se reservan por orden de confirmación."}}]
+          }
+        ]
+      }
+    </script>
   </head>
   <body>
+    <a class="skip-link" href="#main">Saltar al contenido</a>
+
+    <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+      <defs>
+        <symbol id="i-music" viewBox="0 0 24 24"><path d="M9 18V5l12-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="18" cy="16" r="3"/></symbol>
+        <symbol id="i-instagram" viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><path d="M17.5 6.5h.01"/></symbol>
+        <symbol id="i-youtube" viewBox="0 0 24 24"><path d="M2.5 17a24.12 24.12 0 0 1 0-10 2 2 0 0 1 1.4-1.4 49.56 49.56 0 0 1 16.2 0A2 2 0 0 1 21.5 7a24.12 24.12 0 0 1 0 10 2 2 0 0 1-1.4 1.4 49.55 49.55 0 0 1-16.2 0A2 2 0 0 1 2.5 17"/><path d="m10 15 5-3-5-3z"/></symbol>
+        <symbol id="i-whatsapp" viewBox="0 0 24 24"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/><path d="M9.5 8.5c0 3.3 2.7 6 6 6l1-1.5-2-1-1 1a3.8 3.8 0 0 1-2.5-2.5l1-1-1-2Z"/></symbol>
+        <symbol id="i-phone" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></symbol>
+        <symbol id="i-mail" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></symbol>
+        <symbol id="i-pin" viewBox="0 0 24 24"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></symbol>
+        <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></symbol>
+        <symbol id="i-images" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="9" cy="9" r="2"/><path d="m21 15-3.09-3.09a2 2 0 0 0-2.82 0L6 21"/></symbol>
+        <symbol id="i-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5M12 15V3"/></symbol>
+        <symbol id="i-lock" viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></symbol>
+        <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+        <symbol id="i-disc" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="2"/></symbol>
+        <symbol id="i-headphones" viewBox="0 0 24 24"><path d="M3 14h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a9 9 0 0 1 18 0v7a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3"/></symbol>
+        <symbol id="i-speaker" viewBox="0 0 24 24"><rect x="4" y="2" width="16" height="20" rx="2"/><circle cx="12" cy="14" r="4"/><path d="M12 6h.01"/></symbol>
+        <symbol id="i-sparkles" viewBox="0 0 24 24"><path d="m12 3-1.9 5.8a2 2 0 0 1-1.3 1.3L3 12l5.8 1.9a2 2 0 0 1 1.3 1.3L12 21l1.9-5.8a2 2 0 0 1 1.3-1.3L21 12l-5.8-1.9a2 2 0 0 1-1.3-1.3Z"/><path d="M5 3v4M3 5h4M19 17v4M17 19h4"/></symbol>
+        <symbol id="i-heart" viewBox="0 0 24 24"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></symbol>
+        <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></symbol>
+        <symbol id="i-briefcase" viewBox="0 0 24 24"><rect x="2" y="7" width="20" height="14" rx="2"/><path d="M16 21V5a2 2 0 0 0-2-2h-4a2 2 0 0 0-2 2v16"/></symbol>
+        <symbol id="i-send" viewBox="0 0 24 24"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></symbol>
+        <symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+        <symbol id="i-left" viewBox="0 0 24 24"><path d="m15 18-6-6 6-6"/></symbol>
+        <symbol id="i-right" viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/></symbol>
+        <symbol id="i-x" viewBox="0 0 24 24"><path d="M18 6 6 18M6 6l12 12"/></symbol>
+        <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h16"/></symbol>
+        <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+      </defs>
+    </svg>
+
     <header class="site-header" id="top">
       <nav class="nav shell" aria-label="Navegación principal">
-        <a class="brand" href="#inicio" aria-label="DJ ROBLES, inicio">
-          <span class="brand-mark" aria-hidden="true">♫</span><span>ROBLES</span>
+        <a class="brand" href="#inicio" aria-label="DJ Robles, ir al inicio">
+          <span class="brand-mark" aria-hidden="true"><svg class="i" aria-hidden="true"><use href="#i-music"/></svg></span><span>ROBLES</span>
         </a>
-        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Abrir menú" aria-expanded="false">☰</button>
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="navLinks"><svg class="i" aria-hidden="true"><use href="#i-menu"/></svg></button>
         <div class="nav-links" id="navLinks">
-          <a href="#inicio">INICIO</a><a href="#sobre-mi">SOBRE MÍ</a><a href="#servicios">SERVICIOS</a><a href="#galeria">GALERÍA</a><a href="#sesiones">SESIONES</a><a href="#contacto">CONTACTO</a>
+          <a href="#inicio">INICIO</a><a href="#sobre-mi">SOBRE MÍ</a><a href="#servicios">SERVICIOS</a><a href="#galeria">GALERÍA</a><a href="#sesiones">SESIONES</a><a href="#faq">FAQ</a><a href="#contacto">CONTACTO</a>
+          <a href="#contacto" class="button nav-mobile-cta"><svg class="i" aria-hidden="true"><use href="#i-calendar"/></svg> RESERVA TU FECHA</a>
         </div>
-        <a href="#contacto" class="button button-small nav-reserve">▣&nbsp; RESERVAR</a>
+        <a href="#contacto" class="button button-small nav-reserve"><svg class="i" aria-hidden="true"><use href="#i-calendar"/></svg> RESERVAR</a>
       </nav>
     </header>
 
-    <main>
-      <section class="hero" id="inicio">
-        <img class="hero-image" src="assets/dj-crowd-street_d2edfd28.jpg" alt="DJ ROBLES actuando ante una multitud" />
+    <main id="main">
+      <section class="hero" id="inicio" aria-labelledby="hero-title">
+        <picture><source type="image/webp" srcset="assets/img/dj-crowd-street-480.webp 480w, assets/img/dj-crowd-street-960.webp 960w, assets/img/dj-crowd-street-1066.webp 1066w" sizes="100vw" /><img src="assets/img/dj-crowd-street.jpg" alt="DJ Robles pinchando en fiestas patronales ante una calle llena de público" width="1066" height="1600" class="hero-image" fetchpriority="high" decoding="async" /></picture>
         <div class="hero-shade"></div>
         <div class="hero-content shell">
           <p class="eyebrow"><span></span>DJ PROFESIONAL · EVENTOS · ESPAÑA</p>
-          <h1><span>DJ</span><strong>ROBLES</strong></h1>
-          <p class="hero-copy">Música que transforma momentos en <b>recuerdos inolvidables.</b><br />Bodas, fiestas patronales, clubs y eventos corporativos.</p>
-          <div class="waveform" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+          <h1 id="hero-title"><span>DJ</span><strong>ROBLES</strong><span class="sr-only"> — DJ para bodas, fiestas y eventos en España</span></h1>
+          <p class="hero-copy">Música que transforma momentos en <b>recuerdos inolvidables.</b><br />DJ para bodas, fiestas patronales, clubs y eventos corporativos.</p>
+          <div class="waveform" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
           <div class="hero-actions">
-            <a href="#contacto" class="button">▣&nbsp; RESERVA TU FECHA</a>
-            <a href="#galeria" class="button button-ghost">✦&nbsp; VER GALERÍA</a>
+            <a href="#contacto" class="button"><svg class="i" aria-hidden="true"><use href="#i-calendar"/></svg> RESERVA TU FECHA</a>
+            <a href="#galeria" class="button button-ghost"><svg class="i" aria-hidden="true"><use href="#i-images"/></svg> VER GALERÍA</a>
           </div>
         </div>
-        <a class="scroll-cue" href="#sobre-mi" aria-label="Bajar a Sobre mí">⌄</a>
+        <a class="scroll-cue" href="#sobre-mi" aria-label="Bajar a Sobre mí"><svg class="i" aria-hidden="true"><use href="#i-down"/></svg></a>
       </section>
 
-      <section class="stats-strip" aria-label="Estadísticas de DJ ROBLES">
+      <section class="stats-strip" aria-label="DJ Robles en cifras">
         <div class="shell stats-grid">
-          <div><strong data-count="200" data-suffix="+">0</strong><span>EVENTOS</span></div>
-          <div><strong data-count="5" data-suffix=" AÑOS">0</strong><span>EXPERIENCIA</span></div>
-          <div><strong data-count="98" data-suffix="%">0</strong><span>SATISFACCIÓN</span></div>
-          <div><strong data-count="50" data-suffix="+">0</strong><span>CIUDADES</span></div>
+          <div><strong data-count="200" data-suffix="+">200+</strong><span>EVENTOS</span></div>
+          <div><strong data-count="5" data-suffix=" AÑOS">5 AÑOS</strong><span>EXPERIENCIA</span></div>
+          <div><strong data-count="98" data-suffix="%">98%</strong><span>SATISFACCIÓN</span></div>
+          <div><strong data-count="50" data-suffix="+">50+</strong><span>CIUDADES</span></div>
         </div>
       </section>
 
-      <section class="section about" id="sobre-mi">
+      <section class="section about" id="sobre-mi" aria-labelledby="about-title">
         <div class="shell about-grid">
           <div class="photo-collage reveal">
-            <div class="photo-main"><img src="assets/club1_cropped_dc641c4c.jpg" alt="DJ ROBLES actuando en un club" /></div>
-            <div class="photo-inset"><img src="assets/dj-jacket-side_36467e03.jpg" alt="Retrato de DJ ROBLES" /></div>
-            <span class="photo-accent"></span>
+            <div class="photo-main"><picture><source type="image/webp" srcset="assets/img/club1_cropped-480.webp 480w, assets/img/club1_cropped-960.webp 960w, assets/img/club1_cropped-1600.webp 1600w" sizes="(max-width: 960px) 100vw, 45vw" /><img src="assets/img/club1_cropped.jpg" alt="DJ Robles mezclando en la cabina de un club entre luces azules y humo" width="1200" height="1565" loading="lazy" decoding="async" /></picture></div>
+            <div class="photo-inset"><picture><source type="image/webp" srcset="assets/img/dj-jacket-side-480.webp 480w, assets/img/dj-jacket-side-960.webp 960w, assets/img/dj-jacket-side-1600.webp 1600w" sizes="(max-width: 960px) 36vw, 16vw" /><img src="assets/img/dj-jacket-side.jpg" alt="Retrato de DJ Robles con chaqueta de cuero y auriculares" width="1200" height="1800" loading="lazy" decoding="async" /></picture></div>
+            <span class="photo-accent" aria-hidden="true"></span>
           </div>
           <div class="about-copy reveal">
             <p class="eyebrow"><span></span>SOBRE MÍ</p>
-            <h2>LA MÚSICA <em>ES MI PASIÓN</em></h2>
+            <h2 id="about-title">LA MÚSICA <em>ES MI PASIÓN</em></h2>
             <p>Soy <b>ROBLES</b>, DJ profesional con más de 5 años de experiencia animando todo tipo de eventos. Desde fiestas patronales con miles de personas hasta clubs íntimos con atmósferas únicas.</p>
             <p>Trabajo con equipos <b>Pioneer DJ</b> de última generación, garantizando un sonido cristalino y una experiencia visual impactante.</p>
-            <div class="skills" aria-label="Estilos musicales">
-              <div><p><span>House &amp; Tech House</span><b>90%</b></p><i><i style="width:90%"></i></i></div>
-              <div><p><span>Pop &amp; Comercial</span><b>100%</b></p><i><i style="width:100%"></i></i></div>
-              <div><p><span>Reggaeton &amp; Urban</span><b>100%</b></p><i><i style="width:100%"></i></i></div>
-              <div><p><span>80s / 90s / 2000s</span><b>85%</b></p><i><i style="width:85%"></i></i></div>
+            <div class="skills" role="list" aria-label="Estilos musicales">
+              <div role="listitem"><p><span>House &amp; Tech House</span><b>90%</b></p><i style="--w:90%"></i></div>
+              <div role="listitem"><p><span>Pop &amp; Comercial</span><b>100%</b></p><i style="--w:100%"></i></div>
+              <div role="listitem"><p><span>Reggaeton &amp; Urban</span><b>100%</b></p><i style="--w:100%"></i></div>
+              <div role="listitem"><p><span>80s / 90s / 2000s</span><b>85%</b></p><i style="--w:85%"></i></div>
             </div>
             <div class="social-buttons">
-              <a href="https://www.instagram.com/RoblesDJ_/" target="_blank" rel="noopener noreferrer">◎&nbsp; @RoblesDJ_</a>
-              <a href="https://youtube.com/@roblesdj?si=SjEdGa6_qxuHd1c5" target="_blank" rel="noopener noreferrer">▶&nbsp; YOUTUBE</a>
+              <a href="https://www.instagram.com/RoblesDJ_/" target="_blank" rel="noopener noreferrer"><svg class="i" aria-hidden="true"><use href="#i-instagram"/></svg> @RoblesDJ_</a>
+              <a href="https://www.youtube.com/@roblesdj" target="_blank" rel="noopener noreferrer"><svg class="i" aria-hidden="true"><use href="#i-youtube"/></svg> YOUTUBE</a>
             </div>
           </div>
         </div>
       </section>
 
-      <section class="section services-section" id="servicios">
+      <section class="section services-section" id="servicios" aria-labelledby="services-title">
         <div class="shell">
           <div class="section-heading">
             <p class="eyebrow centered"><span></span>SERVICIOS<span></span></p>
-            <h2>LO QUE OFREZCO</h2>
+            <h2 id="services-title">LO QUE OFREZCO</h2>
+            <p>Un servicio de DJ completo y a medida: música, sonido e iluminación para que solo te preocupes de disfrutar.</p>
           </div>
           <div class="services-grid">
-            <article class="service-card reveal"><small>CORE SERVICE</small><span class="service-icon">♫</span><h3>DJ Profesional</h3><p>Sets personalizados con transiciones perfectas. Adaptado a tu estilo y al ambiente que quieres crear en cada momento del evento.</p></article>
-            <article class="service-card reveal"><small>PREMIUM AUDIO</small><span class="service-icon">◖◗</span><h3>Equipo de Sonido</h3><p>Sistema de audio Pioneer DJ de alta gama. Sonido cristalino y potente para cualquier espacio, desde salones íntimos hasta grandes recintos.</p></article>
-            <article class="service-card reveal"><small>VISUAL SHOW</small><span class="service-icon">✦</span><h3>Iluminación LED</h3><p>Luces profesionales sincronizadas con la música. Creamos atmósferas únicas que transforman cualquier espacio en algo espectacular.</p></article>
-            <article class="service-card reveal"><small>WEDDING</small><span class="service-icon">♡</span><h3>Bodas</h3><p>Desde el cocktail hasta el último baile. Música elegante para la ceremonia, dinámica para el banquete y eufórica para la fiesta.</p></article>
-            <article class="service-card reveal"><small>PARTY</small><span class="service-icon">★</span><h3>Fiestas &amp; Cumpleaños</h3><p>Energía y diversión garantizadas. Repertorio adaptado a todos los gustos para que nadie se quede sin bailar.</p></article>
-            <article class="service-card reveal"><small>CORPORATE</small><span class="service-icon">⚡</span><h3>Eventos Corporativos</h3><p>Profesionalismo y ambiente perfecto. Música de fondo para networking, shows para galas y animación para team buildings.</p></article>
+            <article class="service-card reveal"><small>CORE SERVICE</small><span class="service-icon"><svg class="i" aria-hidden="true"><use href="#i-headphones"/></svg></span><h3>DJ Profesional</h3><p>Sets personalizados con transiciones perfectas. Adaptado a tu estilo y al ambiente que quieres crear en cada momento del evento.</p></article>
+            <article class="service-card reveal"><small>PREMIUM AUDIO</small><span class="service-icon"><svg class="i" aria-hidden="true"><use href="#i-speaker"/></svg></span><h3>Equipo de Sonido</h3><p>Sistema de audio Pioneer DJ de alta gama. Sonido cristalino y potente para cualquier espacio, desde salones íntimos hasta grandes recintos.</p></article>
+            <article class="service-card reveal"><small>VISUAL SHOW</small><span class="service-icon"><svg class="i" aria-hidden="true"><use href="#i-sparkles"/></svg></span><h3>Iluminación LED</h3><p>Luces profesionales sincronizadas con la música. Creamos atmósferas únicas que transforman cualquier espacio en algo espectacular.</p></article>
+            <article class="service-card reveal"><small>WEDDING</small><span class="service-icon"><svg class="i" aria-hidden="true"><use href="#i-heart"/></svg></span><h3>DJ para Bodas</h3><p>Desde el cóctel hasta el último baile. Música elegante para la ceremonia, dinámica para el banquete y eufórica para la fiesta.</p></article>
+            <article class="service-card reveal"><small>PARTY</small><span class="service-icon"><svg class="i" aria-hidden="true"><use href="#i-star"/></svg></span><h3>Fiestas, Patronales &amp; Cumpleaños</h3><p>Energía y diversión garantizadas. Repertorio adaptado a todos los gustos para que nadie se quede sin bailar, en la plaza o en casa.</p></article>
+            <article class="service-card reveal"><small>CORPORATE</small><span class="service-icon"><svg class="i" aria-hidden="true"><use href="#i-briefcase"/></svg></span><h3>Eventos Corporativos</h3><p>Profesionalidad y ambiente perfecto. Música de fondo para networking, shows para galas y animación para team buildings.</p></article>
           </div>
         </div>
       </section>
 
-      <section class="section gallery-section" id="galeria">
+      <section class="section gallery-section" id="galeria" aria-labelledby="gallery-title">
         <div class="shell">
           <div class="section-heading">
             <p class="eyebrow centered"><span></span>GALERÍA<span></span></p>
-            <h2>EN ACCIÓN</h2>
+            <h2 id="gallery-title">EN ACCIÓN</h2>
           </div>
-          <div class="gallery-filters" role="tablist" aria-label="Filtrar fotos de la galería">
-            <button class="active" type="button" data-filter="all">TODOS <b>(17)</b></button>
-            <button type="button" data-filter="club">CLUB <b>(9)</b></button>
-            <button type="button" data-filter="outdoor">FIESTAS <b>(8)</b></button>
-            <button type="button" data-filter="studio">ESTUDIO <b>(4)</b></button>
+          <div class="gallery-filters" aria-label="Filtrar fotos de la galería">
+            <button class="active" type="button" data-filter="all" aria-pressed="true">TODOS <b>(20)</b></button>
+            <button type="button" data-filter="club" aria-pressed="false">CLUB <b>(7)</b></button>
+            <button type="button" data-filter="outdoor" aria-pressed="false">FIESTAS <b>(8)</b></button>
+            <button type="button" data-filter="studio" aria-pressed="false">ESTUDIO <b>(5)</b></button>
           </div>
-          <div class="gallery-grid" id="galleryGrid" aria-live="polite"></div>
+          <div class="gallery-grid" id="galleryGrid">
+            <button type="button" class="gallery-item" data-category="outdoor" data-full="assets/img/dj-crowd-street-1066.webp" data-label="Fiestas Patronales · Calle llena" aria-label="Ampliar foto: Fiestas Patronales · Calle llena"><picture><source type="image/webp" srcset="assets/img/dj-crowd-street-480.webp 480w, assets/img/dj-crowd-street-960.webp 960w, assets/img/dj-crowd-street-1066.webp 1066w" sizes="(max-width: 620px) 50vw, (max-width: 960px) 33vw, 25vw" /><img src="assets/img/dj-crowd-street.jpg" alt="DJ Robles pinchando de espaldas ante una calle abarrotada en fiestas patronales" width="1066" height="1600" loading="lazy" decoding="async" /></picture><span aria-hidden="true">Fiestas Patronales · Calle llena</span></button>
+            <button type="button" class="gallery-item" data-category="club" data-full="assets/img/club1_cropped-1600.webp" data-label="Club Night · Red Bull" aria-label="Ampliar foto: Club Night · Red Bull"><picture><source type="image/webp" srcset="assets/img/club1_cropped-480.webp 480w, assets/img/club1_cropped-960.webp 960w, assets/img/club1_cropped-1600.webp 1600w" sizes="(max-width: 620px) 50vw, (max-width: 960px) 33vw, 25vw" /><img src="assets/img/club1_cropped.jpg" alt="DJ Robles mezclando en cabina de club con luces azules, humo y logo de Red Bull" width="1200" height="1565" loading="lazy" decoding="async" /></picture><span aria-hidden="true">Club Night · Red Bull</span></button>
+            <button type="button" class="gallery-item" data-category="outdoor" data-full="assets/img/dj-outdoor-yellow4-1066.webp" data-label="Fiestas Patronales · En directo" aria-label="Ampliar foto: Fiestas Patronales · En directo"><picture><source type="image/webp" srcset="assets/img/dj-outdoor-yellow4-480.webp 480w, assets/img/dj-outdoor-yellow4-960.webp 960w, assets/img/dj-outdoor-yellow4-1066.webp 1066w" sizes="(max-width: 620px) 50vw, (max-width: 960px) 33vw, 25vw" /><img src="assets/img/dj-outdoor-yellow4.jpg" alt="DJ Robles mezclando en una controladora Pioneer DJ en un escenario de fiestas patronales" width="1066" height="1600" loading="lazy" decoding="async" /></picture><span aria-hidden="true">Fiestas Patronales · En directo</span></button>
+            <button type="button" class="gallery-item" data-category="club" data-full="assets/img/club3_cropped-1600.webp" data-label="Club Night · Vibes" aria-label="Ampliar foto: Club Night · Vibes"><picture><source type="image/webp" srcset="assets/img/club3_cropped-480.webp 480w, assets/img/club3_cropped-960.webp 960w, assets/img/club3_cropped-1600.webp 1600w" sizes="(max-width: 620px) 50vw, (max-width: 960px) 33vw, 25vw" /><img src="assets/img/club3_cropped.jpg" alt="DJ Robles animando al público desde la cabina de un club" width="1200" height="680" loading="lazy" decoding="async" /></picture><span aria-hidden="true">Club Night · Vibes</span></button>
+            <button type="button" class="gallery-item" data-category="studio" data-full="assets/img/dj-red-portrait-1600.webp" data-label="Retrato · Luz Roja" aria-label="Ampliar foto: Retrato · Luz Roja"><picture><source type="image/webp" srcset="assets/img/dj-red-portrait-480.webp 480w, assets/img/dj-red-portrait-960.webp 960w, assets/img/dj-red-portrait-1600.webp 1600w" sizes="(max-width: 620px) 50vw, (max-width: 960px) 33vw, 25vw" /><img src="assets/img/dj-red-portrait.jpg" alt="Retrato de DJ Robles con gorra y chaqueta bajo luz roja" width="1200" height="1800" loading="lazy" decoding="async" /></picture><span aria-hidden="true">Retrato · Luz Roja</span></button>
+            <button type="button" class="gallery-item" data-category="outdoor" data-full="assets/img/dj-outdoor-yellow1-1066.webp" data-label="Fiestas Patronales · Agosto 2025" aria-label="Ampliar foto: Fiestas Patronales · Agosto 2025"><picture><source type="image/webp" srcset="assets/img/dj-outdoor-yellow1-480.webp 480w, assets/img/dj-outdoor-yellow1-960.webp 960w, assets/img/dj-outdoor-yellow1-1066.webp 1066w" sizes="(max-width: 620px) 50vw, (max-width: 960px) 33vw, 25vw" /><img src="assets/img/dj-outdoor-yellow1.jpg" alt="DJ Robles con gorra y camiseta amarilla pinchando en fiestas patronales en agosto de 2025" width="1066" height="1600" loading="lazy" decoding="async" /></picture><span aria-hidden="true">Fiestas Patronales · Agosto 2025</span></button>
+            <button type="button" class="gallery-item" data-category="club" data-full="assets/img/dj-purple-mixing-1600.webp" data-label="Club · Luces Moradas" aria-label="Ampliar foto: Club · Luces Moradas"><picture><source type="image/webp" srcset="assets/img/dj-purple-mixing-480.webp 480w, assets/img/dj-purple-mixing-960.webp 960w, assets/img/dj-purple-mixing-1600.webp 1600w" sizes="(max-width: 620px) 50vw, (max-width: 960px) 33vw, 25vw" /><img src="assets/img/dj-purple-mixing.jpg" alt="DJ Robles mezclando con equipo Pioneer DJ bajo luces moradas" width="1200" height="1799" loading="lazy" decoding="async" /></picture><span aria-hidden="true">Club · Luces Moradas</span></button>
+            <button type="button" class="gallery-item" data-category="outdoor" data-full="assets/img/dj-outdoor-yellow2-1066.webp" data-label="Fiestas Patronales · En el mix" aria-label="Ampliar foto: Fiestas Patronales · En el mix"><picture><source type="image/webp" srcset="assets/img/dj-outdoor-yellow2-480.webp 480w, assets/img/dj-outdoor-yellow2-960.webp 960w, assets/img/dj-outdoor-yellow2-1066.webp 1066w" sizes="(max-width: 620px) 50vw, (max-width: 960px) 33vw, 25vw" /><img src="assets/img/dj-outdoor-yellow2.jpg" alt="DJ Robles concentrado en la mezcla durante unas fiestas patronales" width="1066" height="1600" loading="lazy" decoding="async" /></picture><span aria-hidden="true">Fiestas Patronales · En el mix</span></button>
+            <button type="button" class="gallery-item" data-category="club" data-full="assets/img/dj-silhouette-smoke-590.webp" data-label="Club Night · Humo y Luces" aria-label="Ampliar foto: Club Night · Humo y Luces"><picture><source type="image/webp" srcset="assets/img/dj-silhouette-smoke-480.webp 480w, assets/img/dj-silhouette-smoke-590.webp 590w" sizes="(max-width: 620px) 50vw, (max-width: 960px) 33vw, 25vw" /><img src="assets/img/dj-silhouette-smoke.jpg" alt="Cabina de DJ entre humo y luces azules en una sesión de club" width="590" height="884" loading="lazy" decoding="async" /></picture><span aria-hidden="true">Club Night · Humo y Luces</span></button>
+            <button type="button" class="gallery-item" data-category="studio" data-full="assets/img/dj-black-tshirt-1600.webp" data-label="Estudio · Black" aria-label="Ampliar foto: Estudio · Black"><picture><source type="image/webp" srcset="assets/img/dj-black-tshirt-480.webp 480w, assets/img/dj-black-tshirt-960.webp 960w, assets/img/dj-black-tshirt-1600.webp 1600w" sizes="(max-width: 620px) 50vw, (max-width: 960px) 33vw, 25vw" /><img src="assets/img/dj-black-tshirt.jpg" alt="DJ Robles con camiseta negra y auriculares en sesión de estudio" width="1200" height="1800" loading="lazy" decoding="async" /></picture><span aria-hidden="true">Estudio · Black</span></button>
+            <button type="button" class="gallery-item" data-category="outdoor" data-full="assets/img/dj-outdoor-yellow3-1066.webp" data-label="Fiestas Patronales · Concentración" aria-label="Ampliar foto: Fiestas Patronales · Concentración"><picture><source type="image/webp" srcset="assets/img/dj-outdoor-yellow3-480.webp 480w, assets/img/dj-outdoor-yellow3-960.webp 960w, assets/img/dj-outdoor-yellow3-1066.webp 1066w" sizes="(max-width: 620px) 50vw, (max-width: 960px) 33vw, 25vw" /><img src="assets/img/dj-outdoor-yellow3.jpg" alt="DJ Robles ajustando la mezcla al aire libre en fiestas patronales" width="1066" height="1600" loading="lazy" decoding="async" /></picture><span aria-hidden="true">Fiestas Patronales · Concentración</span></button>
+            <button type="button" class="gallery-item" data-category="club" data-full="assets/img/dj-blue-intense-1600.webp" data-label="Club · Intensidad Azul" aria-label="Ampliar foto: Club · Intensidad Azul"><picture><source type="image/webp" srcset="assets/img/dj-blue-intense-480.webp 480w, assets/img/dj-blue-intense-960.webp 960w, assets/img/dj-blue-intense-1600.webp 1600w" sizes="(max-width: 620px) 50vw, (max-width: 960px) 33vw, 25vw" /><img src="assets/img/dj-blue-intense.jpg" alt="DJ Robles con auriculares bajo luces azules intensas en un club" width="1200" height="1799" loading="lazy" decoding="async" /></picture><span aria-hidden="true">Club · Intensidad Azul</span></button>
+            <button type="button" class="gallery-item" data-category="outdoor" data-full="assets/img/dj-outdoor-yellow5-1066.webp" data-label="Fiestas Patronales · Perfil" aria-label="Ampliar foto: Fiestas Patronales · Perfil"><picture><source type="image/webp" srcset="assets/img/dj-outdoor-yellow5-480.webp 480w, assets/img/dj-outdoor-yellow5-960.webp 960w, assets/img/dj-outdoor-yellow5-1066.webp 1066w" sizes="(max-width: 620px) 50vw, (max-width: 960px) 33vw, 25vw" /><img src="assets/img/dj-outdoor-yellow5.jpg" alt="DJ Robles de perfil pinchando en el escenario de fiestas patronales" width="1066" height="1600" loading="lazy" decoding="async" /></picture><span aria-hidden="true">Fiestas Patronales · Perfil</span></button>
+            <button type="button" class="gallery-item" data-category="studio" data-full="assets/img/dj-headphones-hands-1600.webp" data-label="Estudio · Auriculares" aria-label="Ampliar foto: Estudio · Auriculares"><picture><source type="image/webp" srcset="assets/img/dj-headphones-hands-480.webp 480w, assets/img/dj-headphones-hands-960.webp 960w, assets/img/dj-headphones-hands-1600.webp 1600w" sizes="(max-width: 620px) 50vw, (max-width: 960px) 33vw, 25vw" /><img src="assets/img/dj-headphones-hands.jpg" alt="DJ Robles colocándose los auriculares en sesión de estudio" width="1200" height="800" loading="lazy" decoding="async" /></picture><span aria-hidden="true">Estudio · Auriculares</span></button>
+            <button type="button" class="gallery-item" data-category="club" data-full="assets/img/dj-pioneer-mixing-1600.webp" data-label="Club · Pioneer DJ" aria-label="Ampliar foto: Club · Pioneer DJ"><picture><source type="image/webp" srcset="assets/img/dj-pioneer-mixing-480.webp 480w, assets/img/dj-pioneer-mixing-960.webp 960w, assets/img/dj-pioneer-mixing-1600.webp 1600w" sizes="(max-width: 620px) 50vw, (max-width: 960px) 33vw, 25vw" /><img src="assets/img/dj-pioneer-mixing.jpg" alt="DJ Robles mezclando en una controladora Pioneer DJ en un club" width="1200" height="1799" loading="lazy" decoding="async" /></picture><span aria-hidden="true">Club · Pioneer DJ</span></button>
+            <button type="button" class="gallery-item" data-category="outdoor" data-full="assets/img/dj-outdoor-yellow6-1600.webp" data-label="Fiestas Patronales · Setup" aria-label="Ampliar foto: Fiestas Patronales · Setup"><picture><source type="image/webp" srcset="assets/img/dj-outdoor-yellow6-480.webp 480w, assets/img/dj-outdoor-yellow6-960.webp 960w, assets/img/dj-outdoor-yellow6-1600.webp 1600w" sizes="(max-width: 620px) 50vw, (max-width: 960px) 33vw, 25vw" /><img src="assets/img/dj-outdoor-yellow6.jpg" alt="Vista del escenario y equipo de DJ Robles en fiestas patronales" width="1200" height="800" loading="lazy" decoding="async" /></picture><span aria-hidden="true">Fiestas Patronales · Setup</span></button>
+            <button type="button" class="gallery-item" data-category="club" data-full="assets/img/club2_cropped-590.webp" data-label="Club · Red Bull Stage" aria-label="Ampliar foto: Club · Red Bull Stage"><picture><source type="image/webp" srcset="assets/img/club2_cropped-480.webp 480w, assets/img/club2_cropped-590.webp 590w" sizes="(max-width: 620px) 50vw, (max-width: 960px) 33vw, 25vw" /><img src="assets/img/club2_cropped.jpg" alt="Humo y luces azules sobre la mesa de mezclas en el club" width="590" height="724" loading="lazy" decoding="async" /></picture><span aria-hidden="true">Club · Red Bull Stage</span></button>
+            <button type="button" class="gallery-item" data-category="studio" data-full="assets/img/dj-live-blue-1600.webp" data-label="Estudio · Headphones" aria-label="Ampliar foto: Estudio · Headphones"><picture><source type="image/webp" srcset="assets/img/dj-live-blue-480.webp 480w, assets/img/dj-live-blue-960.webp 960w, assets/img/dj-live-blue-1600.webp 1600w" sizes="(max-width: 620px) 50vw, (max-width: 960px) 33vw, 25vw" /><img src="assets/img/dj-live-blue.jpg" alt="DJ Robles sosteniendo unos auriculares hacia la cámara" width="1200" height="1800" loading="lazy" decoding="async" /></picture><span aria-hidden="true">Estudio · Headphones</span></button>
+            <button type="button" class="gallery-item" data-category="outdoor" data-full="assets/img/dj-outdoor-yellow7-1066.webp" data-label="Fiestas Patronales · Auricular" aria-label="Ampliar foto: Fiestas Patronales · Auricular"><picture><source type="image/webp" srcset="assets/img/dj-outdoor-yellow7-480.webp 480w, assets/img/dj-outdoor-yellow7-960.webp 960w, assets/img/dj-outdoor-yellow7-1066.webp 1066w" sizes="(max-width: 620px) 50vw, (max-width: 960px) 33vw, 25vw" /><img src="assets/img/dj-outdoor-yellow7.jpg" alt="DJ Robles escuchando por el auricular durante una sesión al aire libre" width="1066" height="1600" loading="lazy" decoding="async" /></picture><span aria-hidden="true">Fiestas Patronales · Auricular</span></button>
+            <button type="button" class="gallery-item" data-category="studio" data-full="assets/img/dj-jacket-side-1600.webp" data-label="Estudio · Perfil" aria-label="Ampliar foto: Estudio · Perfil"><picture><source type="image/webp" srcset="assets/img/dj-jacket-side-480.webp 480w, assets/img/dj-jacket-side-960.webp 960w, assets/img/dj-jacket-side-1600.webp 1600w" sizes="(max-width: 620px) 50vw, (max-width: 960px) 33vw, 25vw" /><img src="assets/img/dj-jacket-side.jpg" alt="DJ Robles de perfil con chaqueta de cuero y auriculares al cuello" width="1200" height="1800" loading="lazy" decoding="async" /></picture><span aria-hidden="true">Estudio · Perfil</span></button>
+          </div>
         </div>
       </section>
 
-      <section class="section sessions-section" id="sesiones">
+      <section class="section sessions-section" id="sesiones" aria-labelledby="sessions-title">
         <div class="shell">
           <div class="section-heading">
             <p class="eyebrow centered"><span></span>SESIONES<span></span></p>
-            <h2>DESCARGA MIS SETS</h2>
+            <h2 id="sessions-title">DESCARGA MIS SETS</h2>
             <p>Sesiones exclusivas para mis seguidores de Instagram. Sígueme y descarga gratis.</p>
           </div>
           <div class="instagram-banner">
-            <div class="instagram-symbol">◎</div>
+            <div class="instagram-symbol"><svg class="i" aria-hidden="true"><use href="#i-instagram"/></svg></div>
             <div><h3>Sígueme en Instagram</h3><p>Accede a todas las sesiones exclusivas de forma gratuita</p></div>
-            <a href="https://www.instagram.com/RoblesDJ_/" target="_blank" rel="noopener noreferrer">◎&nbsp; SEGUIR EN INSTAGRAM</a>
+            <a href="https://www.instagram.com/RoblesDJ_/" target="_blank" rel="noopener noreferrer"><svg class="i" aria-hidden="true"><use href="#i-instagram"/></svg> SEGUIR EN INSTAGRAM</a>
           </div>
           <div class="sessions-grid">
-            <article class="session-card available"><div class="session-cover"><img src="assets/dj-redbull-blue_b133ffe3.jpg" alt="Pack Session Vol. 1" /><span>VOL. 1</span><b>⇩</b></div><div class="session-content"><h3>Pack Session Vol. 1</h3><time>Marzo 2026</time><p class="tags"><span>Tech House</span><span>House</span><span>Afro House</span></p><p class="session-meta">◷ 1h 20min &nbsp; ♫ 22 tracks &nbsp; ▣ 85 MB</p><button type="button" class="button open-download">⇩&nbsp; DESCARGAR GRATIS</button></div></article>
-            <article class="session-card locked"><div class="session-cover"><img src="assets/dj-silhouette-smoke_b1d64ba2.jpg" alt="Próxima sesión" /><span>VOL. 2</span><em>PRÓXIMAMENTE</em><b>⌑</b></div><div class="session-content"><h3>Pack Session Vol. 2</h3><time>Próximamente</time><p class="tags"><span>Reggaeton</span><span>Urban</span><span>Pop</span></p><button type="button" class="button disabled" disabled>⌑&nbsp; PRÓXIMAMENTE</button></div></article>
-            <article class="session-card locked"><div class="session-cover"><img src="assets/dj-crowd-street_d2edfd28.jpg" alt="Próxima sesión" /><span>VOL. 3</span><em>PRÓXIMAMENTE</em><b>⌑</b></div><div class="session-content"><h3>Pack Session Vol. 3</h3><time>Próximamente</time><p class="tags"><span>80s</span><span>90s</span><span>2000s</span></p><button type="button" class="button disabled" disabled>⌑&nbsp; PRÓXIMAMENTE</button></div></article>
+            <article class="session-card available"><div class="session-cover"><picture><source type="image/webp" srcset="assets/img/dj-redbull-blue-480.webp 480w, assets/img/dj-redbull-blue-960.webp 960w, assets/img/dj-redbull-blue-1600.webp 1600w" sizes="(max-width: 620px) 100vw, (max-width: 960px) 50vw, 33vw" /><img src="assets/img/dj-redbull-blue.jpg" alt="Portada de Pack Session Vol. 1 de DJ Robles" width="1200" height="1799" loading="lazy" decoding="async" /></picture><span>VOL. 1</span><b aria-hidden="true"><svg class="i" aria-hidden="true"><use href="#i-download"/></svg></b></div><div class="session-content"><h3>Pack Session Vol. 1</h3><time datetime="2026-03">Marzo 2026</time><p class="tags"><span>Tech House</span><span>House</span><span>Afro House</span></p><p class="session-meta"><span><svg class="i" aria-hidden="true"><use href="#i-clock"/></svg> 1h 20min</span><span><svg class="i" aria-hidden="true"><use href="#i-music"/></svg> 22 tracks</span><span><svg class="i" aria-hidden="true"><use href="#i-disc"/></svg> 85 MB</span></p><button type="button" class="button open-download"><svg class="i" aria-hidden="true"><use href="#i-download"/></svg> DESCARGAR GRATIS</button></div></article>
+            <article class="session-card locked"><div class="session-cover"><picture><source type="image/webp" srcset="assets/img/dj-silhouette-smoke-480.webp 480w, assets/img/dj-silhouette-smoke-590.webp 590w" sizes="(max-width: 620px) 100vw, (max-width: 960px) 50vw, 33vw" /><img src="assets/img/dj-silhouette-smoke.jpg" alt="Portada de Pack Session Vol. 2, próximamente" width="590" height="884" loading="lazy" decoding="async" /></picture><span>VOL. 2</span><em>PRÓXIMAMENTE</em><b aria-hidden="true"><svg class="i" aria-hidden="true"><use href="#i-lock"/></svg></b></div><div class="session-content"><h3>Pack Session Vol. 2</h3><time>Próximamente</time><p class="tags"><span>Reggaeton</span><span>Urban</span><span>Pop</span></p><button type="button" class="button disabled" disabled><svg class="i" aria-hidden="true"><use href="#i-lock"/></svg> PRÓXIMAMENTE</button></div></article>
+            <article class="session-card locked"><div class="session-cover"><picture><source type="image/webp" srcset="assets/img/dj-outdoor-yellow6-480.webp 480w, assets/img/dj-outdoor-yellow6-960.webp 960w, assets/img/dj-outdoor-yellow6-1600.webp 1600w" sizes="(max-width: 620px) 100vw, (max-width: 960px) 50vw, 33vw" /><img src="assets/img/dj-outdoor-yellow6.jpg" alt="Portada de Pack Session Vol. 3, próximamente" width="1200" height="800" loading="lazy" decoding="async" /></picture><span>VOL. 3</span><em>PRÓXIMAMENTE</em><b aria-hidden="true"><svg class="i" aria-hidden="true"><use href="#i-lock"/></svg></b></div><div class="session-content"><h3>Pack Session Vol. 3</h3><time>Próximamente</time><p class="tags"><span>80s</span><span>90s</span><span>2000s</span></p><button type="button" class="button disabled" disabled><svg class="i" aria-hidden="true"><use href="#i-lock"/></svg> PRÓXIMAMENTE</button></div></article>
           </div>
         </div>
       </section>
 
-      <section class="section contact-section" id="contacto">
-        <img class="contact-bg" src="assets/dj-silhouette-smoke_b1d64ba2.jpg" alt="" />
-        <div class="contact-shade"></div>
+      <section class="section faq-section" id="faq" aria-labelledby="faq-title">
+        <div class="shell faq-shell">
+          <div class="section-heading">
+            <p class="eyebrow centered"><span></span>FAQ<span></span></p>
+            <h2 id="faq-title">PREGUNTAS FRECUENTES</h2>
+          </div>
+          <div class="faq-list">
+            <details class="faq-item reveal"><summary><h3>¿Para qué tipo de eventos puedo contratar a DJ Robles?</h3><span class="faq-icon" aria-hidden="true"><svg class="i"><use href="#i-plus"/></svg></span></summary><p>Bodas, cumpleaños, fiestas patronales, eventos corporativos, clubs y discotecas, y fiestas privadas. Cada sesión se prepara a medida según el tipo de evento y el público.</p></details>
+            <details class="faq-item reveal"><summary><h3>¿En qué zonas trabajas?</h3><span class="faq-icon" aria-hidden="true"><svg class="i"><use href="#i-plus"/></svg></span></summary><p>Trabajo en toda España. Escríbeme con la fecha y la localidad de tu evento y te confirmo la disponibilidad.</p></details>
+            <details class="faq-item reveal"><summary><h3>¿El servicio incluye equipo de sonido e iluminación?</h3><span class="faq-icon" aria-hidden="true"><svg class="i"><use href="#i-plus"/></svg></span></summary><p>Trabajo con equipos Pioneer DJ y puedo encargarme del sistema de sonido y de la iluminación LED sincronizada con la música. El presupuesto se adapta a lo que necesite tu evento y al espacio.</p></details>
+            <details class="faq-item reveal"><summary><h3>¿Qué estilos de música pinchas?</h3><span class="faq-icon" aria-hidden="true"><svg class="i"><use href="#i-plus"/></svg></span></summary><p>House y Tech House, pop y comercial, reggaeton y urban, y clásicos de los 80, 90 y 2000. Antes del evento hablamos para adaptar la música a tus gustos y a los de tus invitados.</p></details>
+            <details class="faq-item reveal"><summary><h3>¿Cómo pido presupuesto?</h3><span class="faq-icon" aria-hidden="true"><svg class="i"><use href="#i-plus"/></svg></span></summary><p>Rellena el formulario de contacto, llámame al +34 637 404 337 o escríbeme por WhatsApp. Te envío un presupuesto personalizado en menos de 24 horas.</p></details>
+            <details class="faq-item reveal"><summary><h3>¿Con cuánta antelación debo reservar?</h3><span class="faq-icon" aria-hidden="true"><svg class="i"><use href="#i-plus"/></svg></span></summary><p>Te recomiendo reservar con la mayor antelación posible, sobre todo para bodas y fiestas de verano, ya que las fechas se reservan por orden de confirmación.</p></details>
+          </div>
+        </div>
+      </section>
+
+      <section class="section contact-section" id="contacto" aria-labelledby="contact-title">
+        <div class="contact-bg" aria-hidden="true"></div>
         <div class="shell contact-content">
           <div class="section-heading">
             <p class="eyebrow centered"><span></span>CONTACTO<span></span></p>
-            <h2>RESERVA TU FECHA</h2>
+            <h2 id="contact-title">RESERVA TU FECHA</h2>
             <p>Cuéntame sobre tu evento y te enviaré un presupuesto personalizado en menos de 24 horas</p>
           </div>
           <div class="contact-grid">
-            <form id="bookingForm" class="booking-form">
-              <div class="form-row"><label>Nombre *<input required name="name" type="text" /></label><label>Email *<input required name="email" type="email" /></label></div>
-              <div class="form-row"><label>Teléfono *<input required name="phone" type="tel" /></label><label>Fecha del evento<input name="date" type="date" /></label></div>
+            <form id="bookingForm" class="booking-form" novalidate>
+              <div class="form-row"><label>Nombre *<input required name="name" type="text" autocomplete="name" /></label><label>Email *<input required name="email" type="email" autocomplete="email" inputmode="email" /></label></div>
+              <div class="form-row"><label>Teléfono *<input required name="phone" type="tel" autocomplete="tel" inputmode="tel" /></label><label>Fecha del evento<input name="date" type="date" id="eventDate" /></label></div>
               <label>Tipo de evento *<select required name="event"><option value="" selected disabled>Selecciona el tipo...</option><option>Boda</option><option>Cumpleaños</option><option>Fiestas Patronales</option><option>Evento Corporativo</option><option>Club / Discoteca</option><option>Fiesta Privada</option><option>Otro</option></select></label>
               <label>Mensaje<textarea name="message" rows="5" placeholder="Cuéntame más sobre tu evento, número de invitados, lugar..."></textarea></label>
-              <button class="button full" type="submit">➤&nbsp; ENVIAR SOLICITUD</button>
-              <p class="form-note" id="formNote" role="status"></p>
+              <div class="form-actions">
+                <button class="button" type="submit" data-channel="email"><svg class="i" aria-hidden="true"><use href="#i-send"/></svg> ENVIAR POR EMAIL</button>
+                <button class="button button-whatsapp" type="submit" data-channel="whatsapp"><svg class="i" aria-hidden="true"><use href="#i-whatsapp"/></svg> ENVIAR POR WHATSAPP</button>
+              </div>
+              <p class="form-note" id="formNote" role="status" aria-live="polite"></p>
             </form>
-            <aside class="contact-cards">
-              <a class="contact-card" href="tel:+34637404337"><span>☎</span><div><small>TELÉFONO</small><b>+34 637 404 337</b><p>Disponible 9:00 - 22:00</p></div></a>
-              <a class="contact-card" href="mailto:BookingRoblesDJ@gmail.com"><span>✉</span><div><small>EMAIL</small><b>BookingRoblesDJ@gmail.com</b><p>Respuesta en 24h</p></div></a>
-              <div class="contact-card"><span>⌖</span><div><small>COBERTURA</small><b>España</b><p>Consulta disponibilidad</p></div></div>
-              <a class="contact-card" href="https://www.instagram.com/RoblesDJ_/" target="_blank" rel="noopener noreferrer"><span>◎</span><div><small>INSTAGRAM</small><b>@RoblesDJ_</b><p>Sígueme para ver más</p></div></a>
-              <a class="contact-card" href="https://youtube.com/@roblesdj?si=SjEdGa6_qxuHd1c5" target="_blank" rel="noopener noreferrer"><span>▶</span><div><small>YOUTUBE</small><b>@RoblesDJ</b><p>Vídeos y actuaciones</p></div></a>
-              <a class="whatsapp" href="https://wa.me/34637404337" target="_blank" rel="noopener noreferrer">◉&nbsp; CONTACTAR POR WHATSAPP</a>
+            <aside class="contact-cards" aria-label="Datos de contacto">
+              <a class="contact-card" href="tel:+34637404337"><span><svg class="i" aria-hidden="true"><use href="#i-phone"/></svg></span><div><small>TELÉFONO</small><b>+34 637 404 337</b><p>Disponible 9:00 - 22:00</p></div></a>
+              <a class="contact-card" href="mailto:BookingRoblesDJ@gmail.com"><span><svg class="i" aria-hidden="true"><use href="#i-mail"/></svg></span><div><small>EMAIL</small><b>BookingRoblesDJ@gmail.com</b><p>Respuesta en 24h</p></div></a>
+              <div class="contact-card"><span><svg class="i" aria-hidden="true"><use href="#i-pin"/></svg></span><div><small>COBERTURA</small><b>Toda España</b><p>Consulta disponibilidad</p></div></div>
+              <a class="contact-card" href="https://www.instagram.com/RoblesDJ_/" target="_blank" rel="noopener noreferrer"><span><svg class="i" aria-hidden="true"><use href="#i-instagram"/></svg></span><div><small>INSTAGRAM</small><b>@RoblesDJ_</b><p>Sígueme para ver más</p></div></a>
+              <a class="contact-card" href="https://www.youtube.com/@roblesdj" target="_blank" rel="noopener noreferrer"><span><svg class="i" aria-hidden="true"><use href="#i-youtube"/></svg></span><div><small>YOUTUBE</small><b>@RoblesDJ</b><p>Vídeos y actuaciones</p></div></a>
+              <a class="whatsapp" href="https://wa.me/34637404337" target="_blank" rel="noopener noreferrer"><svg class="i" aria-hidden="true"><use href="#i-whatsapp"/></svg> CONTACTAR POR WHATSAPP</a>
             </aside>
           </div>
         </div>
       </section>
     </main>
 
-    <footer class="footer"><div class="shell"><div class="footer-top"><a class="brand" href="#inicio"><span class="brand-mark">♫</span><span>ROBLES</span></a><div class="footer-links"><a href="#inicio">INICIO</a><a href="#sobre-mi">SOBRE MÍ</a><a href="#servicios">SERVICIOS</a><a href="#galeria">GALERÍA</a><a href="#sesiones">SESIONES</a><a href="#contacto">CONTACTO</a></div><div class="footer-social"><a href="https://www.instagram.com/RoblesDJ_/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">◎</a><a href="https://youtube.com/@roblesdj?si=SjEdGa6_qxuHd1c5" target="_blank" rel="noopener noreferrer" aria-label="YouTube">▶</a></div></div><div class="footer-bottom"><p>© 2026 DJ ROBLES · TODOS LOS DERECHOS RESERVADOS</p><p>MÚSICA PROFESIONAL · ESPAÑA</p></div></div></footer>
+    <footer class="footer">
+      <div class="shell">
+        <div class="footer-top">
+          <a class="brand" href="#inicio" aria-label="DJ Robles, ir al inicio"><span class="brand-mark" aria-hidden="true"><svg class="i" aria-hidden="true"><use href="#i-music"/></svg></span><span>ROBLES</span></a>
+          <nav class="footer-links" aria-label="Navegación del pie"><a href="#inicio">INICIO</a><a href="#sobre-mi">SOBRE MÍ</a><a href="#servicios">SERVICIOS</a><a href="#galeria">GALERÍA</a><a href="#sesiones">SESIONES</a><a href="#faq">FAQ</a><a href="#contacto">CONTACTO</a></nav>
+          <div class="footer-social"><a href="https://www.instagram.com/RoblesDJ_/" target="_blank" rel="noopener noreferrer" aria-label="Instagram de DJ Robles"><svg class="i" aria-hidden="true"><use href="#i-instagram"/></svg></a><a href="https://www.youtube.com/@roblesdj" target="_blank" rel="noopener noreferrer" aria-label="YouTube de DJ Robles"><svg class="i" aria-hidden="true"><use href="#i-youtube"/></svg></a><a href="https://wa.me/34637404337" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp de DJ Robles"><svg class="i" aria-hidden="true"><use href="#i-whatsapp"/></svg></a></div>
+        </div>
+        <div class="footer-bottom"><p>© <span id="year">2026</span> DJ ROBLES · TODOS LOS DERECHOS RESERVADOS</p><p>DJ PARA BODAS, FIESTAS Y EVENTOS · ESPAÑA</p></div>
+      </div>
+    </footer>
 
-    <div class="modal" id="galleryModal" aria-hidden="true" role="dialog" aria-label="Vista ampliada de galería"><button class="modal-close" data-close-modal aria-label="Cerrar">×</button><button class="modal-arrow prev" id="prevPhoto" aria-label="Foto anterior">‹</button><figure><img id="modalImage" src="" alt="" /><figcaption id="modalCaption"></figcaption></figure><button class="modal-arrow next" id="nextPhoto" aria-label="Foto siguiente">›</button></div>
+    <a class="whatsapp-float" href="https://wa.me/34637404337?text=Hola%20Robles%2C%20quiero%20informaci%C3%B3n%20para%20un%20evento" target="_blank" rel="noopener noreferrer" aria-label="Escribir por WhatsApp"><svg class="i" aria-hidden="true"><use href="#i-whatsapp"/></svg></a>
 
-    <div class="modal" id="downloadModal" aria-hidden="true" role="dialog" aria-label="Descargar sesión"><div class="download-dialog"><button class="modal-close" data-close-download aria-label="Cerrar">×</button><div id="followStep"><div class="modal-icon instagram-symbol">◎</div><h3>PASO 1: SÍGUEME</h3><p>Para descargar <b>Pack Session Vol. 1</b> necesitas seguirme en Instagram.</p><a class="button instagram-button" href="https://www.instagram.com/RoblesDJ_/" target="_blank" rel="noopener noreferrer">◎&nbsp; ABRIR INSTAGRAM Y SEGUIR</a><button id="alreadyFollow" class="outline-action" type="button">YA TE SIGO → CONTINUAR</button></div><div id="confirmStep" hidden><div class="modal-icon">⇩</div><h3>PASO 2: DESCARGA</h3><p>¡Gracias por seguirme! Tu descarga está lista.</p><div class="download-info"><b>♫&nbsp; Pack Session Vol. 1</b><span>1h 20min · 22 tracks · 85 MB</span></div><label class="check-label"><input id="followCheck" type="checkbox" /> Confirmo que sigo a <b>@RoblesDJ_</b> en Instagram y acepto que este contenido es exclusivo para seguidores.</label><a id="downloadLink" class="button full disabled" href="assets/pack-session-vol-1.rar" download="Pack Session Vol. 1.rar" aria-disabled="true">⇩&nbsp; DESCARGAR AHORA</a></div></div></div>
+    <div class="modal gallery-modal" id="galleryModal" hidden role="dialog" aria-modal="true" aria-label="Vista ampliada de galería">
+      <button class="modal-close" type="button" data-close-modal aria-label="Cerrar"><svg class="i" aria-hidden="true"><use href="#i-x"/></svg></button>
+      <button class="modal-arrow prev" type="button" id="prevPhoto" aria-label="Foto anterior"><svg class="i" aria-hidden="true"><use href="#i-left"/></svg></button>
+      <figure><img id="modalImage" src="data:," alt="" /><figcaption id="modalCaption"></figcaption></figure>
+      <button class="modal-arrow next" type="button" id="nextPhoto" aria-label="Foto siguiente"><svg class="i" aria-hidden="true"><use href="#i-right"/></svg></button>
+    </div>
 
-    <script src="script.js"></script>
+    <div class="modal" id="downloadModal" hidden role="dialog" aria-modal="true" aria-labelledby="downloadTitle">
+      <div class="download-dialog">
+        <button class="modal-close" type="button" data-close-download aria-label="Cerrar"><svg class="i" aria-hidden="true"><use href="#i-x"/></svg></button>
+        <div id="followStep"><div class="modal-icon instagram-symbol"><svg class="i" aria-hidden="true"><use href="#i-instagram"/></svg></div><h3 id="downloadTitle">PASO 1: SÍGUEME</h3><p>Para descargar <b>Pack Session Vol. 1</b> necesitas seguirme en Instagram.</p><a class="button instagram-button" href="https://www.instagram.com/RoblesDJ_/" target="_blank" rel="noopener noreferrer"><svg class="i" aria-hidden="true"><use href="#i-instagram"/></svg> ABRIR INSTAGRAM Y SEGUIR</a><button id="alreadyFollow" class="outline-action" type="button">YA TE SIGO → CONTINUAR</button></div>
+        <div id="confirmStep" hidden><div class="modal-icon"><svg class="i" aria-hidden="true"><use href="#i-download"/></svg></div><h3>PASO 2: DESCARGA</h3><p>¡Gracias por seguirme! Tu descarga está lista.</p><div class="download-info"><b><svg class="i" aria-hidden="true"><use href="#i-music"/></svg> Pack Session Vol. 1</b><span>1h 20min · 22 tracks · 85 MB</span></div><label class="check-label"><input id="followCheck" type="checkbox" /> <span>Confirmo que sigo a <b>@RoblesDJ_</b> en Instagram y acepto que este contenido es exclusivo para seguidores.</span></label><a id="downloadLink" class="button full disabled" href="assets/pack-session-vol-1.rar" download="Pack Session Vol. 1.rar" aria-disabled="true" tabindex="-1"><svg class="i" aria-hidden="true"><use href="#i-download"/></svg> DESCARGAR AHORA</a></div>
+      </div>
+    </div>
+
+    <script src="script.js?v=2" defer></script>
   </body>
 </html>
