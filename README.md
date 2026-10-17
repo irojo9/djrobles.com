@@ -7,13 +7,15 @@ Esta carpeta contiene una exportación completa de la web en **HTML, CSS y JavaS
 | `index.html` | Página principal lista para publicar. |
 | `styles.css` | Diseño visual, responsive y animaciones. |
 | `script.js` | Galería filtrable, lightbox, modal de descarga, menú móvil y formulario. |
-| `assets/` | Imágenes, tipografías locales y `pack-session-vol-1.rar`. |
+| `dj-bodas/`, `dj-fiestas-patronales/` | Páginas de servicio para posicionar en Google búsquedas como «DJ para bodas» o «DJ fiestas patronales». |
+| `page.js` | JavaScript ligero de las páginas de servicio (menú móvil, cabecera y animaciones). |
+| `assets/` | Imágenes, tipografías locales y `pack-session-vol-1.rar` (**falta subirlo**: el botón «Descargar» da error 404 hasta que exista). |
 | `_headers` | Cabeceras recomendadas para Cloudflare Pages. |
 | `assets/img/` | Fotos optimizadas: WebP en 480/960/1600 px y JPG de respaldo (las usa la web). |
 | `assets/fonts/*.woff2` | Tipografías en WOFF2 (las `.ttf` y `google-fonts.css` ya no se usan). |
 | `robots.txt`, `sitemap.xml`, `site.webmanifest`, `404.html` | SEO, iconos de la app y página de error. |
 
-> Las fotos originales de `assets/*.jpg` ya no se cargan desde la web; se pueden borrar para aligerar el repositorio. Si añades fotos nuevas, genera también sus versiones WebP en `assets/img/`.
+> Las fotos originales de `assets/*_*.jpg` (~18 MB), las `.ttf`, `google-fonts.css` y `barlow-500.woff2` ya no se cargan desde la web; se pueden borrar para aligerar el repositorio. Si añades fotos nuevas, genera también sus versiones WebP en `assets/img/`.
 
 ## Subir a GitHub
 
