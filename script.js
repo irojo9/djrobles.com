@@ -117,7 +117,7 @@ function onScroll() {
   ticking = false;
 }
 window.addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(onScroll); } }, { passive: true });
-onScroll();
+requestAnimationFrame(onScroll);
 
 const navMap = new Map($$('a[href^="#"]', navLinks).filter((a) => !a.classList.contains('button')).map((a) => [a.getAttribute('href').slice(1), a]));
 const sectionObserver = new IntersectionObserver((entries) => entries.forEach((entry) => {
