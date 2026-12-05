@@ -1,0 +1,5 @@
+# Despliegue en Netlify (fuera de Cloudflare, para evitar el bloqueo de LaLiga).
+# Web estática: no hay comando de build. Netlify lee también el archivo _headers.
+[build]
+  publish = "."
+  command = ""

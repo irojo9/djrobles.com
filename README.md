@@ -15,6 +15,8 @@ Esta carpeta contiene una exportación completa de la web en **HTML, CSS y JavaS
 
 > Las fotos originales de `assets/*.jpg` ya no se cargan desde la web; se pueden borrar para aligerar el repositorio. Si añades fotos nuevas, genera también sus versiones WebP en `assets/img/`.
 
+> ⚠️ **Bloqueo de LaLiga:** durante los partidos las operadoras españolas bloquean IPs de Cloudflare y la web deja de abrir. Para evitarlo, aloja la web en Netlify o Vercel con el DNS en "Solo DNS" (nube gris). Pasos en [`SIN-CLOUDFLARE.md`](SIN-CLOUDFLARE.md).
+
 ## Subir a GitHub
 
 1. Extrae el archivo `djrobles-html-cloudflare.rar` en tu ordenador.
